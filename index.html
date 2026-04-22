@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+  <style>
+    .navbar{
+      display: flex;
+      gap: 40px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: dimgray;
+      font-size: medium;
+      margin-left: 50px;
+    }
+    .icon{
+      margin-top: 15px;
+    }
+    .nav1{
+      margin-left: 730px;
+      margin-top: 15px;
+    }
+    .nav2{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid dimgray;
+      height: 35px;
+      width: 85px;
+      border-radius: 10px;
+      margin-top: 6px;
+    }
+    .bigtext{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 25px;
+      margin-left: 170px;
+      margin-top: 120px;
+    }
+    .text{
+      color: dimgray;
+      font-size: medium;
+      font-family: Arial, Helvetica, sans-serif;
+      margin-left:170px ;
+      margin-top: 50px;
+    }
+    button{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: black;
+      color: white;
+      border-radius: 10px;
+      width: 115px;
+      height: 45px;
+      font-size: 15px;
+      font-family: Arial, Helvetica, sans-serif;
+      margin-left: 170px;
+      margin-top: 30px;
+      cursor: pointer;
+    }
+    button:hover{
+      background-color: white;
+      color: black;
+    }
+
+    .logolar{
+      display: flex;
+      gap: 40px;
+      height: 20px;
+      margin-left: 170px;
+      margin-top: 40px;
+    }
+    .bigphoto{
+      display: flex;
+      justify-content: end;
+      align-items: end;
+      margin-right: 150px;
+      margin-top: -430px;
+    }
+
+       @media screen and (max-width: 500px) {
+        .navbar {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          margin-top: 40px;
+        }
+        .buttons {
+          display: flex;
+        }
+      }
+
+  </style>
+</head>
+<body>
+  <div class="navbar" style="display: flex;">
+    <div class="icon">
+      <img src="images/logo.svg" alt="logo" style="width: 80px; height: 28px;">
+    </div>
+    <p>Features</p>
+    <p>Company</p>
+    <p>Careers</p>
+    <p>About</p>
+
+    <div class="nav1">
+      <span>Login</span>
+    </div>
+   
+    <div class="nav2">
+      <span>Register</span>
+    </div>
+  </div>
+
+  <div class="bigtext">
+    <h1>Make <br> remote work</h1>
+  </div>
+
+  <div class="text">
+    <p>Get your team in sync, no matter your location.<br>
+       Streamline processes, create team rituals, and<br>
+        watch productivity soar.</p>
+  </div>
+
+  <button>
+    <p>Learn more</p>
+  </button>
+
+  <div class="logolar">
+    <img src="images/client-audiophile.svg" alt="" style="height: 30px;">
+    <img src="images/client-databiz.svg" alt="">
+    <img src="images/client-maker.svg" alt="" style="height: 30px;">
+    <img src="images/client-meet.svg" alt="">
+  </div>
+
+  <div class="bigphoto">
+    <img src="images/image-hero-desktop.png" alt="" style="height: 550px;">
+  </div>
+
+  <script>
+      const btnBurger = document.querySelector(".btn-burger");
+      const btnX = document.querySelector(".btn-x");
+      const nav = document.querySelector("nav");
+      btnBurger.addEventListener("click", function () {
+        btnX.classList.toggle("current");
+        btnBurger.classList.toggle("current");
+        nav.classList.toggle("hidden");
+      });
+      btnX.addEventListener("click", function () {
+        btnBurger.classList.toggle("current");
+        btnX.classList.toggle("current");
+        nav.classList.toggle("hidden");
+      });
+    </script>
+</body>
+</html>
